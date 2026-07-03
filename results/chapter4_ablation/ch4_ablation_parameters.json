@@ -1,0 +1,46 @@
+{
+  "seed_schedule": "seed_i = base_seed + 17 * i",
+  "base_seed": 42,
+  "trials": 15,
+  "particles": 40,
+  "iterations": 90,
+  "c1": 1.5,
+  "c2": 1.5,
+  "w_max": 0.9,
+  "w_min": 0.35,
+  "w_fixed_for_non_adaptive": 0.729,
+  "two_opt_interval": 20,
+  "cruise_speed_m_s": 12.0,
+  "variants": [
+    {
+      "name": "IPSO (Full)",
+      "chaos": true,
+      "adaptive_w": true,
+      "two_opt": true
+    },
+    {
+      "name": "w/o Chaos Init",
+      "chaos": false,
+      "adaptive_w": true,
+      "two_opt": true
+    },
+    {
+      "name": "w/o Adaptive w",
+      "chaos": true,
+      "adaptive_w": false,
+      "two_opt": true
+    },
+    {
+      "name": "w/o 2-opt",
+      "chaos": true,
+      "adaptive_w": true,
+      "two_opt": false
+    },
+    {
+      "name": "StdPSO (None)",
+      "chaos": false,
+      "adaptive_w": false,
+      "two_opt": false
+    }
+  ]
+}
